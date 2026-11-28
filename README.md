@@ -34,7 +34,6 @@
 | 重启提示 | 识别磁盘版本高于运行版本，提示重启 DSH |
 
 ## 界面与状态
-
 ```mermaid
 stateDiagram-v2
     [*] --> Checking: 打开 DSH Web
