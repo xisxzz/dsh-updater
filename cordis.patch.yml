@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-updater
+      name: '@local/dsh-updater'

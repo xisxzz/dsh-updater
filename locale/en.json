@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Update Checker",
+    "description": "Checks for a new DSH version at startup, with update now, snooze, and launch/day frequency controls."
+  }
+}
